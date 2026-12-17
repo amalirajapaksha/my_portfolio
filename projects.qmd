@@ -5,8 +5,7 @@ page-layout: full
 toc: false
 ---
 
-<div id="projects-container">
-
+:::::::::::::: {#projects-container}
 ::::: grid
 ::: {.g-col-12 .g-col-md-6 .project-card}
 ![](images/project1.png){width="100px" style="float:left; margin-right:1em;"}
@@ -98,11 +97,12 @@ toc: false
 [View Project](https://github.com/amalirajapaksha/Xbar_R_charts){.view-project-btn target="_blank"}
 :::
 ::::
+::::::::::::::
 
-</div>
+::: {#pagination .project-pagination}
+:::
 
-<div id="pagination" class="project-pagination"></div>
-
+```{=html}
 <script>
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -200,3 +200,4 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 </script>
+```
