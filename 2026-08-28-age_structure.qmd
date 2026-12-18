@@ -1,9 +1,0 @@
----
-title: "**Sri Lanka Dengue Dashboard**"
-date: 2026-08-28
-categories: [R, Data Visualization, Dengue, Quarto, GitHub]
-image: ../images/age_structure.png
-description: "<span style='font-size:14px'>A step-by-step guide to building your first website using Quarto, covering setup, structure, and deployment on GitHub Pages.</span>"
----
-
-# 
